@@ -151,12 +151,3 @@ def main():
 
 if __name__ == '__main__':
     main()
-
-
-
-# no2aat mohema
-# كل module له named logger
-#
-# Console + File logging جاهز
-#
-# Professional وجاهز للـ GitHub
